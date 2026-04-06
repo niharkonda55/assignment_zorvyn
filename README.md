@@ -890,4 +890,9 @@ No Bearer required for Swagger UI (read-only schema in dev).
 python manage.py test
 ```
 
+Use /admin to login to superuser
+username: admin
+password: admin@123
+
+
 Covers login, role gates on records, dashboard aggregation, superuser compatibility.

@@ -1,8 +1,10 @@
 from django.contrib import admin
 from django.urls import include, path
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
+from django.http import HttpResponse
 
 urlpatterns = [
+    path("", lambda request: HttpResponse("Backend is running!!!")),
     path("admin/", admin.site.urls),
     # Auth + records + users under /api/ (see config/api_urls.py).
     path("api/", include("config.api_urls")),
